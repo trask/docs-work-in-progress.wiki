@@ -27,21 +27,15 @@ _TODO_ add link with additional help for modifying different application servers
 
 ### Point the agent to your Application Insights resource
 
-There are two options to point the agent to your Application Insights resource:
-
-1. Create a file named `ApplicationInsights.json` in the same directory as your `applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar`, e.g.
-
-   ```
-   {
-     "connectionString": "InstrumentationKey=00000000-0000-0000-0000-000000000000"
-   }
-   ```
-
-2. Or setting the environment variable `APPLICATIONINSIGHTS_CONNECTION_STRING`, e.g.
+Set the environment variable `APPLICATIONINSIGHTS_CONNECTION_STRING`, e.g.
 
    ```
    export APPLICATIONINSIGHTS_CONNECTION_STRING=InstrumentationKey=00000000-0000-0000-0000-000000000000
    ```
+
+You can find the connection string in your Application Insights resource, e.g.
+
+
 
 # Auto-collection of requests, dependencies and logs
 

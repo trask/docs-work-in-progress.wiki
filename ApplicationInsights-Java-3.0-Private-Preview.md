@@ -1,3 +1,11 @@
+# Table of contents
+
+* [Overview](#overview)
+* [Getting started](#getting-started)
+* [Auto-collection of requests, dependencies and logs](#auto-collection-of-requests-dependencies-and-logs)
+* [Sending custom telemetry from your application](#sending-custom-telemetry-from-your-application)
+* [Upgrading from Application Insights Java SDK 2.x](#upgrading-from-application-insights-java-sdk-2x)
+
 # Overview
 
 One of the major goals of 3.0 is to simplify the onboarding experience.

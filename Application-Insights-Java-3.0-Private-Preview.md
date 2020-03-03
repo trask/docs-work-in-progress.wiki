@@ -26,8 +26,11 @@ _TODO_ add link with additional help for modifying different application servers
 
 Set the environment variable `APPLICATIONINSIGHTS_CONNECTION_STRING`, e.g.
 
-`export APPLICATIONINSIGHTS_CONNECTION_STRING=InstrumentationKey=00000000-0000-0000-0000-000000000000`
+    export APPLICATIONINSIGHTS_CONNECTION_STRING=InstrumentationKey=00000000-0000-0000-0000-000000000000
 
+   ```
+   export APPLICATIONINSIGHTS_CONNECTION_STRING=InstrumentationKey=00000000-0000-0000-0000-000000000000
+   ```
 You can find the connection string in your Application Insights resource, e.g.
 
 <img src="https://github.com/trask/docs-work-in-progress/blob/master/connectionstring.png" width="75%">

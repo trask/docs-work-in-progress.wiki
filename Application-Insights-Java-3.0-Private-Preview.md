@@ -1,7 +1,7 @@
 # Table of contents
 
 * [Overview](#overview)
-* [Getting started](#getting-started)
+* [Quick start](#quick-start)
 * [Auto-collection of requests, dependencies and logs](#auto-collection-of-requests-dependencies-and-logs)
 * [Sending custom telemetry from your application](#sending-custom-telemetry-from-your-application)
 * [Upgrading from Application Insights Java SDK 2.x](#upgrading-from-application-insights-java-sdk-2x)
@@ -14,18 +14,15 @@ Adding the Application Insights Java SDK to your application is no longer requir
 
 But don't worry, you can still [send custom telemetry from your application](#sending-custom-telemetry-from-your-application) if you wish, and the 3.0 agent will track and correlate it along with the auto-collected telemetry.
 
-# Getting started
+# Quick start
 
-The minimum steps to get started are now:
+### 1. Point the JVM to the agent
 
-1. Add `-javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar` to your application's JVM args
-2. Point this agent to your Application Insights resource
-
-### Modifying your application's JVM args
+Add `-javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar` to your application's JVM args
 
 _TODO_ add link with additional help for modifying different application servers' JVM args
 
-### Point the agent to your Application Insights resource
+### 2. Point the agent to your Application Insights resource
 
 Set the environment variable `APPLICATIONINSIGHTS_CONNECTION_STRING`, e.g.
 
@@ -35,7 +32,7 @@ Set the environment variable `APPLICATIONINSIGHTS_CONNECTION_STRING`, e.g.
 
 You can find the connection string in your Application Insights resource, e.g.
 
-
+<img src="https://github.com/trask/docs-work-in-progress/blob/master/connectionstring.png" width="75%">
 
 # Auto-collection of requests, dependencies and logs
 

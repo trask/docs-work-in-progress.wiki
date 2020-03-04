@@ -69,7 +69,7 @@ Logs
 * Log4j
 * SLF4J/Logback
 
-:tada: means new in 3.0
+[ :tada: _new since 2.x_ ]
 
 # Sending custom telemetry from your application
 

@@ -43,29 +43,29 @@ Now start up your application and go to your Application Insights resource in th
 The following are auto-collected by the agent:
 
 Requests
-* JMS Consumers :sparkles:
-* Kafka Consumers :sparkles:
-* Netty/WebFlux :sparkles:
+* JMS Consumers :sparkler:
+* Kafka Consumers :sparkler:
+* Netty/WebFlux :sparkler:
 * Servlets
-* Spring Scheduling :sparkles:
+* Spring Scheduling :sparkler:
 
 Dependencies with distributed trace propagation
 * Apache HttpClient and HttpAsyncClient
-* gRPC :sparkles:
+* gRPC :sparkler:
 * java.net.HttpURLConnection
-* JMS :sparkles:
-* Kafka :sparkles:
-* Netty client :sparkles:
+* JMS :sparkler:
+* Kafka :sparkler:
+* Netty client :sparkler:
 * OkHttp
 
 Other dependencies
-* Cassandra :sparkles:
+* Cassandra :sparkler:
 * JDBC
-* MongoDB (both async :sparkles: and sync)
-* Redis (both Lettuce :sparkles: and Jedis)
+* MongoDB (both async :sparkler: and sync)
+* Redis (both Lettuce :sparkler: and Jedis)
 
 Logs
-* java.util.logging :sparkles:
+* java.util.logging :sparkler:
 * Log4j
 * SLF4J/Logback
 

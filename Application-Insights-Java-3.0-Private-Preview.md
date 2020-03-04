@@ -43,29 +43,29 @@ Now start up your application and go to your Application Insights resource in th
 The following are auto-collected by the agent:
 
 Requests
-* JMS Consumers :hatching_chick:
-* Kafka Consumers :hatching_chick:
-* Netty/WebFlux :hatching_chick:
+* JMS Consumers :butterfly:
+* Kafka Consumers :butterfly:
+* Netty/WebFlux :butterfly:
 * Servlets
-* Spring Scheduling :hatching_chick:
+* Spring Scheduling :butterfly:
 
 Dependencies with distributed trace propagation
 * Apache HttpClient and HttpAsyncClient
-* gRPC :hatching_chick:
+* gRPC :butterfly:
 * java.net.HttpURLConnection
-* JMS :hatching_chick:
-* Kafka :hatching_chick:
-* Netty client :hatching_chick:
+* JMS :butterfly:
+* Kafka :butterfly:
+* Netty client :butterfly:
 * OkHttp
 
 Other dependencies
-* Cassandra :hatching_chick:
+* Cassandra :butterfly:
 * JDBC
-* MongoDB (both async :hatching_chick: and sync)
-* Redis (both Lettuce :hatching_chick: and Jedis)
+* MongoDB (both async :butterfly: and sync)
+* Redis (both Lettuce :butterfly: and Jedis)
 
 Logs
-* java.util.logging :hatching_chick:
+* java.util.logging :butterfly:
 * Log4j
 * SLF4J/Logback
 

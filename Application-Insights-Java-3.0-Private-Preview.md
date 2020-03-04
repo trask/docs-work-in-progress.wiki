@@ -43,31 +43,33 @@ Now start up your application and go to your Application Insights resource in th
 The following are auto-collected by the agent:
 
 Requests
-* JMS Consumers :butterfly:
-* Kafka Consumers :butterfly:
-* Netty/WebFlux :butterfly:
+* JMS Consumers :tada:
+* Kafka Consumers :tada:
+* Netty/WebFlux :tada:
 * Servlets
-* Spring Scheduling :butterfly:
+* Spring Scheduling :tada:
 
 Dependencies with distributed trace propagation
 * Apache HttpClient and HttpAsyncClient
-* gRPC :butterfly:
+* gRPC :tada:
 * java.net.HttpURLConnection
-* JMS :butterfly:
-* Kafka :butterfly:
-* Netty client :butterfly:
+* JMS :tada:
+* Kafka :tada:
+* Netty client :tada:
 * OkHttp
 
 Other dependencies
-* Cassandra :butterfly:
+* Cassandra :tada:
 * JDBC
-* MongoDB (both async :butterfly: and sync)
-* Redis (both Lettuce :butterfly: and Jedis)
+* MongoDB (async :tada: and sync)
+* Redis (Lettuce :tada: and Jedis)
 
 Logs
-* java.util.logging :butterfly:
+* java.util.logging :tada:
 * Log4j
 * SLF4J/Logback
+
+:tada: means new in 3.0
 
 # Sending custom telemetry from your application
 

@@ -43,29 +43,29 @@ Now start up your application and go to your Application Insights resource in th
 The following are auto-collected by the agent:
 
 Requests
-* JMS Consumers :new:
-* Kafka Consumers :new:
-* Netty/WebFlux :new:
+* JMS Consumers :tada:
+* Kafka Consumers :tada:
+* Netty/WebFlux :tada:
 * Servlets
-* Spring Scheduling :new:
+* Spring Scheduling :tada:
 
 Dependencies with distributed trace propagation
 * Apache HttpClient and HttpAsyncClient
-* gRPC :new:
+* gRPC :tada:
 * java.net.HttpURLConnection
-* JMS :new:
-* Kafka :new:
-* Netty client :new:
+* JMS :tada:
+* Kafka :tada:
+* Netty client :tada:
 * OkHttp
 
 Other dependencies
-* Cassandra :new:
+* Cassandra :tada:
 * JDBC
-* MongoDB (both async :new: and sync)
-* Redis (both Lettuce :new: and Jedis)
+* MongoDB (both async :tada: and sync)
+* Redis (both Lettuce :tada: and Jedis)
 
 Logs
-* java.util.logging :new:
+* java.util.logging :tada:
 * Log4j
 * SLF4J/Logback
 

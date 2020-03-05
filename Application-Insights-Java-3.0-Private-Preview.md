@@ -98,7 +98,7 @@ Add `applicationinsights-core-2.5.1.jar` to your application (all 2.x versions a
 Create a `TelemetryClient`, e.g.
 
 ```
-  public static final TelemetryClient telemetryClient = new TelemetryClient();
+  private static final TelemetryClient telemetryClient = new TelemetryClient();
 ```
 
 and use that for sending custom telemetry.

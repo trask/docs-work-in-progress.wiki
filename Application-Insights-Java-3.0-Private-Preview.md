@@ -135,7 +135,7 @@ and use that for sending custom telemetry.
 
 You can send custom log telemetry via your favorite logging framework.
 
-But if you want, you can also use Application Insights Java SDK 2.x:
+Or you can also use Application Insights Java SDK 2.x:
 
 ```
   telemetryClient.trackTrace(message, SeverityLevel.Warning, properties);
@@ -145,7 +145,7 @@ But if you want, you can also use Application Insights Java SDK 2.x:
 
 You can send custom exception telemetry via your favorite logging framework.
 
-But if you want, you can also use Application Insights Java SDK 2.x:
+Or you can also use Application Insights Java SDK 2.x:
 
 ```
   try {

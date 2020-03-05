@@ -103,19 +103,19 @@ Create a `TelemetryClient`, e.g.
 
 and use that for sending custom telemetry.
 
-##### Events
+#### Events
 
 ```
   telemetryClient.trackEvent("WinGame");
 ```
 
-##### Metrics
+#### Metrics
 
 ```
   telemetryClient.trackMetric("queueLength", 42.0);
 ```
 
-##### Dependencies
+#### Dependencies
 
 ```
   boolean success = false;
@@ -131,7 +131,7 @@ and use that for sending custom telemetry.
   }
 ```
 
-##### Logs
+#### Logs
 
 You can send custom log telemetry via your favorite logging framework.
 
@@ -141,7 +141,7 @@ But if you want, you can also use Application Insights Java SDK 2.x:
   telemetryClient.trackTrace(message, SeverityLevel.Warning, properties);
 ```
 
-##### Exceptions
+#### Exceptions
 
 You can send custom exception telemetry via your favorite logging framework.
 

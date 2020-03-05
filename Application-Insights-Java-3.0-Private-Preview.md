@@ -79,11 +79,11 @@ We plan to initially support Micrometer, OpenTelemetry API, and the popular logg
 
 Application Insights Java 3.0 will automatically capture telemetry that is sent to these APIs, and correlate it along with all of the auto-collected telemetry.
 
-For this reason, we are not planning to release a separate Application Insights SDK with 3.0 at this time.
+For this reason, we are not planning to release an SDK with Application Insights 3.0 at this time.
 
 Application Insights Java 3.0 is already listening for telemetry that is sent to the Application Insights Java SDK 2.x. We have no plans to remove this support, as it is an important part of the upgrade story for existing 2.x users, and it fills an important gap in our custom telemetry support until OpenTelemetry API is GA.
 
-### Sending custom telemetry using Application Insights Java SDK 2.x
+## Sending custom telemetry using Application Insights Java SDK 2.x
 
 Add `applicationinsights-core-2.5.1.jar` to your application (all 2.x versions are supported by Application Insights Java 3.0, but it's worth using the latest if you have a choice), e.g.
 

@@ -16,13 +16,17 @@ But don't worry, you can still [send custom telemetry from your application](#se
 
 # Quick start
 
-### 1. Point the JVM to the agent
+### 1. Download the agent
+
+https://applicationinsightsjava.blob.core.windows.net/privatepreview/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar
+
+### 2. Point the JVM to the agent
 
 Add `-javaagent:path/to/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar` to your application's JVM args
 
 _TODO_ add link with additional help for modifying different application servers' JVM args
 
-### 2. Point the agent to your Application Insights resource
+### 3. Point the agent to your Application Insights resource
 
 Set the environment variable `APPLICATIONINSIGHTS_CONNECTION_STRING`, e.g.
 
@@ -34,7 +38,7 @@ You can find the connection string in your Application Insights resource, e.g.
 
 <img src="https://github.com/trask/docs-work-in-progress/blob/master/connectionstring.png" width="75%">
 
-### 3. That's it!
+### 4. That's it!
 
 Now start up your application and go to your Application Insights resource in the Azure portal to see your monitoring data. Note: it may take a few minutes for your monitoring data to show up in the portal.
 

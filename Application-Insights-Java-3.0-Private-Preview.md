@@ -18,7 +18,7 @@ But don't worry, you can still [send custom telemetry from your application](#se
 
 ### 1. Download the agent
 
-https://applicationinsightsjava.blob.core.windows.net/privatepreview/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar
+Download [applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar](https://applicationinsightsjava.blob.core.windows.net/privatepreview/applicationinsights-agent-3.0.0-PRIVATEPREVIEW.jar)
 
 ### 2. Point the JVM to the agent
 
